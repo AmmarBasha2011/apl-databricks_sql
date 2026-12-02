@@ -1,0 +1,20 @@
+{
+  "name": "databricks_sql",
+  "package": "databricks-sql-connector",
+  "version": "1.0.0",
+  "title": "مكتبة databricks_sql — داتابريكس للغة APL",
+  "description": "داتابريكس. كلمات عربية للغة APL تلف حزمة databricks.sql.",
+  "entry": "databricks_sql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "databricks-sql-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "databricks_sql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-databricks_sql"
+}
